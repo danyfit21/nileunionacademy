@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nile Union Academy — From the Nile to the Nations</title>
+<meta name="description" content="Nile Union Academy is a Christ-centered boarding and day high school near Cairo, Egypt. Shaping minds, hearts, and hands for a life of purpose and service. Grades 9–12.">
+<meta property="og:title" content="Nile Union Academy">
+<meta property="og:description" content="A Christ-centered academy shaping minds, hearts, and hands for a life of purpose and service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Scroll progress */
+  #scrollProgress { position:fixed; top:0; left:0; height:3px; background:var(--gold); z-index:2000; width:0; transition:width .1s; }
+</style>
+</head>
+<body>
+
+<div id="scrollProgress"></div>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="1.png" alt="Nile Union Academy Logo">
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">Nile Union Academy</span>
+        <span class="nav-logo-tagline">Head · Heart · Hand</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li class="nav-item active"><a href="index.html">Home</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="about.html">About NUA</a>
+        <div class="dropdown">
+          <a href="about.html">About Us</a>
+          <a href="glance.html">NUA at a Glance</a>
+          <a href="history.html">History of NUA</a>
+          <a href="beliefs.html">Our Beliefs</a>
+          <a href="staff.html">Admin &amp; Staff</a>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="#">Academics</a>
+        <div class="dropdown">
+          <a href="online-learning.html">Online Learning</a>
+          <a href="qa.html">Q &amp; A</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="news.html">News &amp; Events</a></li>
+      <li class="nav-item"><a href="admissions.html">Admissions</a></li>
+      <li class="nav-item"><a href="contact.html">Contact</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="#">More</a>
+        <div class="dropdown">
+          <a href="contribute.html">Contribute</a>
+          <a href="staff-emails.html">Staff Emails</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Contact Us</a>
+      <a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <div class="mobile-nav-sub">
+    <a href="glance.html">NUA at a Glance</a>
+    <a href="history.html">History of NUA</a>
+    <a href="beliefs.html">Our Beliefs</a>
+    <a href="staff.html">Admin &amp; Staff</a>
+  </div>
+  <a href="news.html">News &amp; Events</a>
+  <a href="admissions.html">Admissions</a>
+  <a href="online-learning.html">Online Learning</a>
+  <a href="qa.html">Q &amp; A</a>
+  <a href="contact.html">Contact Us</a>
+  <a href="contribute.html">Contribute</a>
+  <a href="staff-emails.html">Staff Emails</a>
+  <div class="mobile-nav-ctas">
+    <a href="admissions.html" class="btn btn-primary" style="justify-content:center">Apply Now →</a>
+    <a href="contact.html" class="btn btn-outline" style="justify-content:center">Contact Us</a>
+  </div>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?w=1920&q=85&auto=format&fit=crop')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-overlay-glow"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-deco-circles">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow hero-a1">
+      <span class="eyebrow-dot"></span>
+      Seventh-day Adventist · Est. 1954 · Cairo, Egypt
+    </div>
+    <h1 class="hero-title hero-a2">
+      From the Nile<br>
+      <span class="accent italic">to the Nations</span>
+    </h1>
+    <p class="hero-sub hero-a3">
+      A Christ-centered academy shaping minds, hearts, and hands for a life of purpose and service — near the banks of the great Nile.
+    </p>
+    <div class="hero-ctas hero-a4">
+      <a href="admissions.html" class="btn btn-primary btn-lg">Apply Now →</a>
+      <a href="about.html" class="btn btn-outline btn-lg">Explore NUA</a>
+    </div>
+  </div>
+
+  <div class="hero-stats hero-a5">
+    <div class="hero-stat">
+      <span class="hero-stat-val">1954</span>
+      <span class="hero-stat-lbl">Established</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">9–12</span>
+      <span class="hero-stat-lbl">Grades Offered</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">30+</span>
+      <span class="hero-stat-lbl">Nations Alumni</span>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════ VIDEO SECTION ══════════ -->
+<section class="section video-section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:52px">
+      <div class="section-label" style="justify-content:center" data-reveal>
+        <span>Experience NUA</span>
+      </div>
+      <h2 class="section-title fade-up">See Academy Life in Motion</h2>
+      <p class="section-subtitle fade-up d2" style="margin:0 auto">
+        From morning worship to graduation day — discover what makes the Nile Union Academy experience unforgettable.
+      </p>
+    </div>
+    <!-- Set officialVideoUrl to your YouTube embed link -->
+    <div class="video-wrap scale-in" data-video="https://www.youtube.com/embed/PASTE_YOUTUBE_VIDEO_ID_HERE">
+      <img class="video-thumb" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=85&auto=format&fit=crop" alt="NUA Campus Life">
+      <div class="video-cover">
+        <div class="play-btn"></div>
+      </div>
+      <span class="video-label">▶ Experience Nile Union Academy</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ HEAD · HEART · HAND ══════════ -->
+<section class="section hhh-section">
+  <div class="container">
+    <div class="text-center" style="position:relative;z-index:1">
+      <div class="section-label" style="justify-content:center" data-reveal>
+        <span>Our Philosophy</span>
+      </div>
+      <h2 class="section-title light fade-up">A Wholesome Approach<br><em>to Education</em></h2>
+      <p class="section-subtitle light fade-up d2" style="margin:0 auto">
+        At NUA, education is never just academic. We nurture every dimension of a student's being — the intellect, the character, and the hands that serve.
+      </p>
+    </div>
+    <div class="hhh-grid" style="position:relative;z-index:1">
+      <div class="hhh-card fade-up d1">
+        <span class="hhh-num">01</span>
+        <div class="hhh-icon">🧠</div>
+        <h3 class="hhh-title">Head</h3>
+        <p class="hhh-sub">Intellect &amp; Academic Excellence</p>
+        <p class="hhh-text">Rigorous American-style curriculum with English instruction, preparing students for higher education and lifelong intellectual inquiry. Critical thinking, scientific reasoning, and a love of learning are cultivated in every classroom.</p>
+      </div>
+      <div class="hhh-card fade-up d3">
+        <span class="hhh-num">02</span>
+        <div class="hhh-icon">❤️</div>
+        <h3 class="hhh-title">Heart</h3>
+        <p class="hhh-sub">Character &amp; Christian Formation</p>
+        <p class="hhh-text">Christ-centered values woven into every aspect of campus life. Morning worship, Sabbath services, spiritual retreats, and a caring community that shapes compassionate, disciplined, and principled young men and women.</p>
+      </div>
+      <div class="hhh-card fade-up d5">
+        <span class="hhh-num">03</span>
+        <div class="hhh-icon">🤝</div>
+        <h3 class="hhh-title">Hand</h3>
+        <p class="hhh-sub">Service &amp; Practical Skills</p>
+        <p class="hhh-text">Learning by doing — from vocational skills and campus responsibilities to community service and global mission. Students graduate ready not just for university, but for a life of meaningful service to God and humanity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT / AT A GLANCE ══════════ -->
+<section class="section about-section">
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <div class="section-label fade-left">About NUA</div>
+        <h2 class="section-title fade-left d1">Welcome to<br><em>Nile Union Academy</em></h2>
+        <p class="section-subtitle fade-left d2">
+          Founded in 1954, Nile Union Academy stands as a beacon of Christian education in the heart of the Middle East and North Africa. As a Seventh-day Adventist institution located near Cairo, Egypt, we have been shaping generations of young leaders for over seven decades.
+        </p>
+        <p class="fade-left d3" style="font-size:.96rem;color:var(--text-muted);line-height:1.9;margin-top:18px;max-width:520px">
+          Our boarding and day school serves students in grades 9 through 12, offering an American-style curriculum taught primarily in English. We welcome students from Egypt, across Africa, the Middle East, and beyond — creating a truly international Christian community.
+        </p>
+        <div class="fade-left d4" style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap">
+          <a href="about.html" class="btn btn-primary">Learn About NUA</a>
+          <a href="admissions.html" class="btn btn-outline-dark">Admissions Info</a>
+        </div>
+      </div>
+      <div>
+        <div class="fade-right" style="position:relative">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=85&auto=format&fit=crop" alt="NUA Classroom" style="border-radius:var(--radius-lg);width:100%;height:440px;object-fit:cover;box-shadow:var(--shadow-lg)">
+          <div style="position:absolute;bottom:-28px;left:-28px;background:var(--primary);border-radius:var(--radius-lg);padding:24px 32px;max-width:240px;box-shadow:var(--shadow-md)">
+            <p style="font-family:var(--font-display);font-size:2.4rem;font-weight:700;color:var(--gold);line-height:1">70+</p>
+            <p style="font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-top:6px">Years of Christian<br>Educational Excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-row fade-up d2" style="margin-top:100px">
+      <div class="stat-box">
+        <span class="stat-val" data-counter="1954">1954</span>
+        <span class="stat-lbl">Year Founded</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-val">9–12</span>
+        <span class="stat-lbl">Grades Offered</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-val">30+</span>
+        <span class="stat-lbl">Nations Represented</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-val">100%</span>
+        <span class="stat-lbl">Christ-Centered</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ LEGACY / HISTORY ══════════ -->
+<section class="section legacy-section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:16px">
+      <div class="section-label" style="justify-content:center" data-reveal>Our Legacy</div>
+      <h2 class="section-title text-center fade-up">A History of Purpose</h2>
+      <p class="section-subtitle text-center fade-up d2" style="margin:0 auto">Seven decades of shaping lives in the cradle of civilization — from the banks of the Nile to communities across the globe.</p>
+    </div>
+
+    <div class="legacy-numbers">
+      <div class="legacy-num fade-up d1">
+        <span class="legacy-num-val">1954</span>
+        <span class="legacy-num-lbl">Since</span>
+      </div>
+      <div class="legacy-num fade-up d2">
+        <span class="legacy-num-val">4</span>
+        <span class="legacy-num-lbl">Grades 9–12</span>
+      </div>
+      <div class="legacy-num fade-up d3">
+        <span class="legacy-num-val">2</span>
+        <span class="legacy-num-lbl">Boarding &amp; Day</span>
+      </div>
+      <div class="legacy-num fade-up d4">
+        <span class="legacy-num-val">∞</span>
+        <span class="legacy-num-lbl">Global Alumni Community</span>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item fade-left">
+        <div class="tl-dot"></div>
+        <div>
+          <span class="tl-year">1954</span>
+          <h3 class="tl-title">The Academy is Founded</h3>
+          <p class="tl-text">Nile Union Academy opens its doors near Cairo, Egypt, under the Seventh-day Adventist Church. A vision of Christian education in the heart of the Middle East takes root.</p>
+        </div>
+      </div>
+      <div class="tl-item fade-left d2">
+        <div class="tl-dot"></div>
+        <div>
+          <span class="tl-year">1970s</span>
+          <h3 class="tl-title">Growth &amp; Community</h3>
+          <p class="tl-text">NUA grows into a full boarding school, welcoming students from across Egypt, Africa, and the broader Adventist world. Campus facilities expand and the curriculum deepens.</p>
+        </div>
+      </div>
+      <div class="tl-item fade-left d3">
+        <div class="tl-dot"></div>
+        <div>
+          <span class="tl-year">1990s</span>
+          <h3 class="tl-title">International Expansion</h3>
+          <p class="tl-text">The student body becomes increasingly international, with families from over 30 nations choosing NUA for its unique combination of spiritual formation and academic rigor.</p>
+        </div>
+      </div>
+      <div class="tl-item fade-left d4">
+        <div class="tl-dot"></div>
+        <div>
+          <span class="tl-year">Today</span>
+          <h3 class="tl-title">A Global Legacy Continues</h3>
+          <p class="tl-text">NUA alumni serve as doctors, educators, pastors, engineers, and leaders across the globe — living proof of the academy's mission: Head, Heart, and Hand for a life of purpose and service.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:52px">
+      <a href="history.html" class="btn btn-outline-dark">Read the Full History</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ IMAGE SPLIT ══════════ -->
+<div class="img-split">
+  <div class="img-panel">
+    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=900&q=85&auto=format&fit=crop" alt="NUA Library">
+  </div>
+  <div class="content-panel">
+    <div class="fade-right">
+      <div class="gold-line"></div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.8rem);color:var(--white);margin-bottom:20px;line-height:1.15">The Academy<br><em>Experience</em></h2>
+      <p style="font-size:.96rem;color:rgba(255,255,255,.72);line-height:1.9;margin-bottom:28px">
+        At NUA, education extends far beyond the classroom. Our residential campus provides a structured environment where students develop independence, deepen faith, build lifelong friendships, and discover their God-given potential.
+      </p>
+      <p style="font-size:.96rem;color:rgba(255,255,255,.72);line-height:1.9;margin-bottom:36px">
+        From morning devotions to evening study halls, from Sabbath worship to competitive sports — every element of campus life is intentionally designed to shape the whole person.
+      </p>
+      <a href="about.html#experience" class="btn btn-primary">Explore Campus Life</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ NUA EXPERIENCE CARDS ══════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label fade-left">Life at NUA</div>
+    <div class="grid-2" style="align-items:flex-start;margin-bottom:48px">
+      <h2 class="section-title fade-left d1">The Pillars of the<br><em>NUA Experience</em></h2>
+      <p class="section-subtitle fade-right d2" style="margin-top:8px">Discover the six dimensions of life at Nile Union Academy — each one carefully crafted to shape graduates who are ready for the world.</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card wide tall fade-in">
+        <img class="exp-card-img" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900&q=85&auto=format&fit=crop" alt="Inside the Classroom">
+        <div class="exp-card-layer"></div>
+        <div class="exp-card-body">
+          <span class="exp-tag">Academics</span>
+          <h3 class="exp-name">Inside the Classroom</h3>
+          <p class="exp-desc">Experienced teachers, American-style curriculum, and an English-immersive environment that prepares students for global universities and professions.</p>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="exp-card fade-in d2" style="height:248px">
+          <img class="exp-card-img" src="https://images.unsplash.com/photo-1504052434569-70ea828baca9?w=700&q=85&auto=format&fit=crop" alt="Spiritual Experience">
+          <div class="exp-card-layer"></div>
+          <div class="exp-card-body">
+            <span class="exp-tag">Faith</span>
+            <h3 class="exp-name">The Spiritual Experience</h3>
+            <p class="exp-desc">Daily worship, Sabbath services, and a vibrant Christian community.</p>
+          </div>
+        </div>
+        <div class="exp-card fade-in d3" style="height:248px">
+          <img class="exp-card-img" src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?w=700&q=85&auto=format&fit=crop" alt="Beyond the Classroom">
+          <div class="exp-card-layer"></div>
+          <div class="exp-card-body">
+            <span class="exp-tag">Campus Life</span>
+            <h3 class="exp-name">Beyond the Classroom</h3>
+            <p class="exp-desc">Sports, arts, service projects, and activities that build character.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="exp-grid" style="margin-top:24px">
+      <div class="exp-card fade-up d1">
+        <img class="exp-card-img" src="https://images.unsplash.com/photo-1627556704290-2b1f5853ff78?w=700&q=85&auto=format&fit=crop" alt="Excellency Tradition">
+        <div class="exp-card-layer"></div>
+        <div class="exp-card-body">
+          <span class="exp-tag">Excellence</span>
+          <h3 class="exp-name">Excellency Tradition</h3>
+          <p class="exp-desc">Decades of academic achievement and service excellence define the NUA standard.</p>
+        </div>
+      </div>
+      <div class="exp-card fade-up d2">
+        <img class="exp-card-img" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=700&q=85&auto=format&fit=crop" alt="Academy Experience">
+        <div class="exp-card-layer"></div>
+        <div class="exp-card-body">
+          <span class="exp-tag">Community</span>
+          <h3 class="exp-name">Academy Experience</h3>
+          <p class="exp-desc">A diverse international residential community building global perspective.</p>
+        </div>
+      </div>
+      <div class="exp-card fade-up d3">
+        <img class="exp-card-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&q=85&auto=format&fit=crop" alt="After the Academy">
+        <div class="exp-card-layer"></div>
+        <div class="exp-card-body">
+          <span class="exp-tag">Alumni</span>
+          <h3 class="exp-name">After the Academy</h3>
+          <p class="exp-desc">NUA graduates lead in medicine, ministry, education, and business worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SPIRITUAL SPLIT ══════════ -->
+<div class="img-split">
+  <div class="content-panel-wine">
+    <div class="fade-left">
+      <div class="gold-line"></div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.8rem);color:var(--white);margin-bottom:20px;line-height:1.15">The Spiritual<br><em>Experience</em></h2>
+      <p style="font-size:.96rem;color:rgba(255,255,255,.72);line-height:1.9;margin-bottom:28px">
+        Our faith is not an add-on — it is the foundation. Every day at NUA begins and ends with God. Morning worships, Sabbath School, Week of Prayer, and mission outreach activities keep Christ at the center of academy life.
+      </p>
+      <p style="font-size:.96rem;color:rgba(255,255,255,.72);line-height:1.9;margin-bottom:36px">
+        Students from different Christian backgrounds come together, deepening their personal faith and learning to live out the Great Commission in a globalized world.
+      </p>
+      <a href="beliefs.html" class="btn btn-primary">Our Beliefs</a>
+    </div>
+  </div>
+  <div class="img-panel">
+    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=900&q=85&auto=format&fit=crop" alt="NUA Spiritual Life">
+  </div>
+</div>
+
+<!-- ══════════ TESTIMONIALS ══════════ -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="text-center" style="position:relative;z-index:1">
+      <div class="section-label" style="justify-content:center" data-reveal>Voices of NUA</div>
+      <h2 class="section-title light text-center fade-up">What Our Community Says</h2>
+    </div>
+    <div class="testi-slider fade-in d2" style="position:relative;z-index:1">
+      <div class="testi-track">
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"NUA shaped who I am today. The combination of rigorous academics, deep spiritual life, and a loving international community prepared me for everything life has thrown at me. I am forever grateful."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div>
+                <span class="testi-name">Asaad Ibrahim</span>
+                <span class="testi-role">NUA Alumni · Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"Teaching at NUA is a privilege. The students here have an incredible hunger to learn, and the Christian environment makes it possible to teach not just content, but character. This school is truly special."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">E</div>
+              <div>
+                <span class="testi-name">Erin Van Gelder</span>
+                <span class="testi-role">Maths &amp; Science Teacher</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"The friendships I made at NUA are from every corner of the world — and they are friendships for life. I learned to see through different eyes, and that has made all the difference in my career and my ministry."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">T</div>
+              <div>
+                <span class="testi-name">Thomas Safwat</span>
+                <span class="testi-role">NUA Alumni · Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"As Head Teacher, I witness daily how NUA transforms young people. The holistic philosophy — Head, Heart, Hand — is not just a slogan. It is lived out in every classroom, every dormitory, and every act of worship."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">T</div>
+              <div>
+                <span class="testi-name">Thelma Z. Ndlovu</span>
+                <span class="testi-role">Head Teacher</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"Coming from Egypt to study at NUA was the best decision my family ever made. The quality of education, the spiritual grounding, and the sense of belonging — I found my calling within these walls."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">K</div>
+              <div>
+                <span class="testi-name">Krollos Khamis</span>
+                <span class="testi-role">NUA Alumni · Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <p class="testi-quote">"I came to NUA as a teacher, and NUA made me a better person. The faculty here shares a mission, not just a job. Every day we pour into students who go on to change the world. That is the NUA difference."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">J</div>
+              <div>
+                <span class="testi-name">Joseph Santana</span>
+                <span class="testi-role">Maths &amp; Sciences Teacher</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-dots" style="position:relative;z-index:1">
+      <div class="testi-dot active"></div>
+      <div class="testi-dot"></div>
+      <div class="testi-dot"></div>
+      <div class="testi-dot"></div>
+      <div class="testi-dot"></div>
+      <div class="testi-dot"></div>
+    </div>
+    <div class="testi-controls">
+      <button class="testi-btn" id="testiPrev" aria-label="Previous">←</button>
+      <button class="testi-btn" id="testiNext" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ADMISSIONS CTA ══════════ -->
+<section class="section admissions-cta">
+  <div class="container">
+    <div class="cta-inner fade-up">
+      <div class="gold-line center"></div>
+      <h2 class="cta-title">Your future starts<br><span>with purpose.</span></h2>
+      <p class="cta-text">
+        Join a generation of young men and women who are discovering their calling on the banks of the Nile. Applications are now open for the upcoming academic year.
+      </p>
+      <div class="cta-btns">
+        <a href="admissions.html" class="btn btn-primary btn-lg">Apply Now →</a>
+        <a href="contact.html" class="btn btn-outline btn-lg">Contact Admissions</a>
+        <a href="qa.html" class="btn btn-ghost btn-lg">Ask a Question</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="1.png" alt="NUA Logo" class="footer-logo">
+        <p class="footer-about">A Seventh-day Adventist boarding and day high school near Cairo, Egypt. Offering grades 9–12 with an American-style curriculum, shaping minds, hearts, and hands for a life of purpose and global service since 1954.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social-a" aria-label="Facebook">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="f-social-a" aria-label="Instagram">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="f-social-a" aria-label="YouTube">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+          <a href="#" class="f-social-a" aria-label="WhatsApp">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="f-col-title">Quick Links</h4>
+        <ul class="f-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="history.html">History of NUA</a></li>
+          <li><a href="beliefs.html">Our Beliefs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="staff.html">Admin &amp; Staff</a></li>
+          <li><a href="online-learning.html">Online Learning</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="qa.html">Q &amp; A</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="f-col-title">More</h4>
+        <ul class="f-links">
+          <li><a href="glance.html">NUA at a Glance</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contribute.html">Contribute</a></li>
+          <li><a href="staff-emails.html">Staff Emails</a></li>
+        </ul>
+        <div style="margin-top:32px">
+          <a href="admissions.html" class="btn btn-primary btn-sm">Apply Now →</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="f-col-title">Contact Us</h4>
+        <div class="f-contact-row">
+          <div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="f-contact-text">Nile Union Academy<br>Km 8, Alexandria Desert Road<br>Near Cairo, Egypt</div>
+        </div>
+        <div class="f-contact-row">
+          <div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="f-contact-text">info@nuasda.org</div>
+        </div>
+        <div class="f-contact-row">
+          <div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 13.4a19.79 19.79 0 01-3.07-8.67A2 2 0 013.6 2.56h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 10.1a16 16 0 006 6l.92-.92a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 17l-.08-.08z"/></svg></div>
+          <div class="f-contact-text">+20 2 3835 0000</div>
+        </div>
+        <div class="f-contact-row">
+          <div class="f-contact-icon">🌐</div>
+          <div class="f-contact-text">www.nuasda.org</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© 2025 Nile Union Academy. All rights reserved. | A Seventh-day Adventist Institution</p>
+      <div class="f-bottom-links">
+        <a href="contact.html">Privacy</a>
+        <a href="contact.html">Terms</a>
+        <a href="admissions.html">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-inner">
+    <button class="modal-close" id="videoModalClose" aria-label="Close video">✕</button>
+    <iframe id="videoModalFrame" src="" allowfullscreen allow="autoplay"></iframe>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

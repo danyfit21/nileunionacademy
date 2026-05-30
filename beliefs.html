@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Beliefs — Nile Union Academy</title>
+<meta name="description" content="Nile Union Academy is a Seventh-day Adventist institution. Explore the core beliefs and faith foundations that guide our community and education.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.beliefs-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.belief-card { background:#fff; border-radius:12px; padding:28px 24px; border:1px solid rgba(0,57,92,.08); box-shadow:0 4px 20px rgba(0,57,92,.06); transition:transform .3s,box-shadow .3s; }
+.belief-card:hover { transform:translateY(-4px); box-shadow:0 12px 40px rgba(0,57,92,.14); }
+.belief-num { font-family:'Cormorant Garamond',serif; font-size:2.4rem; font-weight:700; color:var(--gold); line-height:1; margin-bottom:8px; }
+.belief-card h3 { font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-weight:700; color:var(--primary); margin:0 0 10px; }
+.belief-card p { font-size:.875rem; color:#666; line-height:1.7; margin:0; }
+.belief-highlight { background:var(--primary); color:#fff; }
+.belief-highlight h3 { color:var(--gold); }
+.belief-highlight p { color:rgba(255,255,255,.8); }
+.belief-highlight .belief-num { color:rgba(255,255,255,.3); }
+@media(max-width:900px){ .beliefs-grid{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:580px){ .beliefs-grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="1.png" alt="Nile Union Academy Logo"><div class="nav-logo-text"><span class="nav-logo-name">Nile Union Academy</span><span class="nav-logo-tagline">Head · Heart · Hand</span></div></a>
+    <ul class="nav-links">
+      <li class="nav-item"><a href="index.html">Home</a></li>
+      <li class="nav-item has-dropdown active"><a href="about.html">About NUA</a><div class="dropdown"><a href="about.html">About Us</a><a href="glance.html">NUA at a Glance</a><a href="history.html">History of NUA</a><a href="beliefs.html">Our Beliefs</a><a href="staff.html">Admin &amp; Staff</a></div></li>
+      <li class="nav-item has-dropdown"><a href="#">Academics</a><div class="dropdown"><a href="online-learning.html">Online Learning</a><a href="qa.html">Q &amp; A</a></div></li>
+      <li class="nav-item"><a href="news.html">News &amp; Events</a></li>
+      <li class="nav-item"><a href="admissions.html">Admissions</a></li>
+      <li class="nav-item"><a href="contact.html">Contact</a></li>
+      <li class="nav-item has-dropdown"><a href="#">More</a><div class="dropdown"><a href="contribute.html">Contribute</a><a href="staff-emails.html">Staff Emails</a></div></li>
+    </ul>
+    <div class="nav-ctas"><a href="contact.html" class="btn btn-ghost btn-sm">Contact Us</a><a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a></div>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="about.html">About Us</a>
+  <div class="mobile-nav-sub"><a href="glance.html">NUA at a Glance</a><a href="history.html">History of NUA</a><a href="beliefs.html">Our Beliefs</a><a href="staff.html">Admin &amp; Staff</a></div>
+  <a href="online-learning.html">Online Learning</a><a href="qa.html">Q &amp; A</a><a href="news.html">News &amp; Events</a><a href="admissions.html">Admissions</a><a href="contact.html">Contact</a><a href="contribute.html">Contribute</a><a href="staff-emails.html">Staff Emails</a>
+  <div style="padding:16px 0;border-top:1px solid rgba(255,255,255,.15);margin-top:8px"><a href="admissions.html" class="btn btn-primary" style="width:100%;text-align:center">Apply Now</a></div>
+</div>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=1600&q=85&auto=format&fit=crop')">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <a href="about.html">About NUA</a> <span>›</span> <span>Our Beliefs</span></div>
+    <h1 class="page-hero-title">Our <em>Beliefs</em></h1>
+    <p class="page-hero-sub">Faith, Scripture, and the hope of salvation — the foundation upon which NUA is built.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-pad bg-white">
+  <div class="container">
+    <div class="split-grid">
+      <div class="fade-left">
+        <div class="section-tag">Faith Foundation</div>
+        <h2 class="section-title">Adventist Education,<br><em>Grounded in Scripture</em></h2>
+        <p class="prose">Nile Union Academy is a Seventh-day Adventist institution. Everything we do — how we teach, how we relate, how we live — flows from our conviction that the Bible is the inspired Word of God and that Jesus Christ is the center of all truth.</p>
+        <p class="prose">We hold to the 28 Fundamental Beliefs of the Seventh-day Adventist Church, which represent the core teachings of Scripture as understood by the worldwide Adventist community. These beliefs form the spiritual foundation of every aspect of life and learning at NUA.</p>
+        <a href="https://www.adventist.org/beliefs/" target="_blank" class="btn btn-primary mt-32">Explore All 28 Beliefs →</a>
+      </div>
+      <div class="fade-right">
+        <img src="https://images.unsplash.com/photo-1473177104440-ffee2f376098?w=800&q=85&auto=format&fit=crop" alt="Faith and Scripture" style="width:100%;border-radius:16px;box-shadow:0 24px 64px rgba(0,57,92,.15)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE BELIEFS HIGHLIGHT -->
+<section class="section-pad bg-deep">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center">
+      <div class="section-tag">Core Beliefs</div>
+      <h2 class="section-title" style="color:#fff">The Doctrines That<br><em style="color:var(--gold)">Guide Us</em></h2>
+      <p class="section-sub" style="color:rgba(255,255,255,.7);max-width:600px;margin:0 auto">From the authority of Scripture to the Second Coming of Christ — these are the pillars of our faith.</p>
+    </div>
+    <div class="cards-grid-2 mt-48">
+      <div class="mission-card fade-up d1">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>The Holy Scriptures</h3>
+        <p>The Bible is the inspired Word of God — the revelation of His will for humanity, the standard of character, the test of experience, and the authoritative revealer of doctrines.</p>
+      </div>
+      <div class="mission-card fade-up d2">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3>The Trinity</h3>
+        <p>There is one God: Father, Son, and Holy Spirit — a unity of three co-eternal Persons. God is immortal, all-powerful, all-knowing, above all, and present everywhere.</p>
+      </div>
+      <div class="mission-card fade-up d3">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <h3>The Sabbath</h3>
+        <p>The fourth commandment of God's law requires the observance of the seventh-day Sabbath. The Sabbath is a day of rest, worship, and service — a sign of God's creative and redemptive power.</p>
+      </div>
+      <div class="mission-card fade-up d4">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <h3>The Second Coming</h3>
+        <p>The second coming of Christ is the blessed hope of the church — a literal, personal, worldwide event. This glorious event will mark the end of human history as we know it.</p>
+      </div>
+      <div class="mission-card fade-up d5">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+        <h3>Wholeness of Humanity</h3>
+        <p>God created humanity as a psychosomatic whole. Mind, body, and spirit are interrelated — which is why Adventist education gives equal attention to the development of the whole person.</p>
+      </div>
+      <div class="mission-card fade-up d6">
+        <div class="mission-card-icon"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>The Church</h3>
+        <p>The church is the community of believers who confess Jesus as Lord. It is one body with many members, called from every nation to worship God, encourage one another, and witness to the world.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 28 FUNDAMENTALS OVERVIEW -->
+<section class="section-pad bg-light">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;margin-bottom:48px">
+      <div class="section-tag">The 28 Fundamentals</div>
+      <h2 class="section-title">All Areas of <em>Belief</em></h2>
+    </div>
+    <div class="beliefs-grid">
+      <div class="belief-card fade-up d1"><div class="belief-num">01</div><h3>Holy Scriptures</h3><p>The Bible as the inspired Word of God and ultimate authority in all matters of faith and practice.</p></div>
+      <div class="belief-card fade-up d2 belief-highlight"><div class="belief-num">02</div><h3>The Trinity</h3><p>One God in three co-eternal Persons: Father, Son, and Holy Spirit.</p></div>
+      <div class="belief-card fade-up d3"><div class="belief-num">03</div><h3>God the Father</h3><p>The eternal, all-knowing Creator and Sustainer of the universe.</p></div>
+      <div class="belief-card fade-up d4"><div class="belief-num">04</div><h3>God the Son</h3><p>Jesus Christ — fully divine and fully human — our Savior and Lord.</p></div>
+      <div class="belief-card fade-up d5"><div class="belief-num">05</div><h3>God the Holy Spirit</h3><p>The divine presence who convicts, guides, comforts, and empowers believers.</p></div>
+      <div class="belief-card fade-up d6"><div class="belief-num">06</div><h3>Creation</h3><p>God is Creator — the universe and humanity are the work of His hands.</p></div>
+      <div class="belief-card fade-up d1"><div class="belief-num">07</div><h3>The Nature of Humanity</h3><p>Created in God's image, human beings are of inestimable worth.</p></div>
+      <div class="belief-card fade-up d2"><div class="belief-num">08</div><h3>The Great Controversy</h3><p>A cosmic conflict between Christ and Satan — the battle between good and evil.</p></div>
+      <div class="belief-card fade-up d3 belief-highlight"><div class="belief-num">09</div><h3>Life, Death &amp; Resurrection</h3><p>Christ's atoning sacrifice and triumphant resurrection as the basis of our salvation.</p></div>
+      <div class="belief-card fade-up d4"><div class="belief-num">10</div><h3>The Experience of Salvation</h3><p>Justification, sanctification, and redemption through faith in Christ alone.</p></div>
+      <div class="belief-card fade-up d5"><div class="belief-num">11</div><h3>Growing in Christ</h3><p>The daily walk of discipleship and transformation by the Holy Spirit.</p></div>
+      <div class="belief-card fade-up d6"><div class="belief-num">12</div><h3>The Church</h3><p>The community of believers called to worship, witness, and serve.</p></div>
+    </div>
+    <div style="text-align:center;margin-top:48px">
+      <a href="https://www.adventist.org/beliefs/" target="_blank" class="btn btn-primary">See All 28 Fundamental Beliefs →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="admissions-cta">
+  <div class="admissions-cta-bg" style="background-image:url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&q=85&auto=format&fit=crop')"></div>
+  <div class="admissions-cta-overlay"></div>
+  <div class="container admissions-cta-content">
+    <div class="section-tag">Join Our Community</div>
+    <h2 class="admissions-cta-title">Rooted in faith,<br><em>prepared for the world.</em></h2>
+    <div class="cta-buttons">
+      <a href="admissions.html" class="btn btn-gold">Apply Now →</a>
+      <a href="contact.html" class="btn btn-outline-white">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a href="index.html" class="f-logo"><img src="1.png" alt="NUA Logo"><div><span class="f-logo-name">Nile Union Academy</span><span class="f-logo-tag">Head · Heart · Hand</span></div></a><p class="f-about">A Christ-centered Seventh-day Adventist boarding and day high school near Cairo, Egypt.</p><div class="f-socials"><a href="#" class="f-social-a" aria-label="Facebook"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></div></div>
+      <div><h4 class="f-col-title">Quick Links</h4><ul class="f-links"><li><a href="about.html">About Us</a></li><li><a href="history.html">History of NUA</a></li><li><a href="beliefs.html">Our Beliefs</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="staff.html">Admin &amp; Staff</a></li><li><a href="news.html">News &amp; Events</a></li></ul></div>
+      <div><h4 class="f-col-title">More</h4><ul class="f-links"><li><a href="glance.html">NUA at a Glance</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="contribute.html">Contribute</a></li><li><a href="staff-emails.html">Staff Emails</a></li></ul><div style="margin-top:32px"><a href="admissions.html" class="btn btn-primary btn-sm">Apply Now →</a></div></div>
+      <div><h4 class="f-col-title">Contact Us</h4><div class="f-contact-row"><div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="f-contact-text">Km 8, Alexandria Desert Road<br>Near Cairo, Egypt</div></div><div class="f-contact-row"><div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="f-contact-text">info@nuasda.org</div></div></div>
+    </div>
+    <div class="footer-bottom"><p class="f-copy">© 2025 Nile Union Academy. All rights reserved. | A Seventh-day Adventist Institution</p><div class="f-bottom-links"><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="admissions.html">Apply Now</a></div></div>
+  </div>
+</footer>
+
+<div class="video-modal" id="videoModal"><div class="video-modal-inner"><button class="modal-close" id="videoModalClose">✕</button><iframe id="videoModalFrame" src="" allowfullscreen allow="autoplay"></iframe></div></div>
+<script src="script.js"></script>
+</body>
+</html>

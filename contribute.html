@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribute — Nile Union Academy</title>
+<meta name="description" content="Support the mission of Nile Union Academy. Your contribution helps provide a Christ-centered education to students from across the Middle East, Africa, and the world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.giving-options { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.giving-card { background:#fff; border-radius:16px; padding:36px 28px; box-shadow:0 6px 32px rgba(0,57,92,.09); border:2px solid transparent; text-align:center; transition:all .3s; cursor:pointer; }
+.giving-card:hover,.giving-card.featured { border-color:var(--gold); transform:translateY(-4px); box-shadow:0 16px 48px rgba(0,57,92,.15); }
+.giving-card.featured { background:var(--primary); }
+.giving-card.featured h3,.giving-card.featured .giving-amount { color:#fff; }
+.giving-card.featured p { color:rgba(255,255,255,.8); }
+.giving-amount { font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:700; color:var(--primary); line-height:1; margin-bottom:4px; }
+.giving-period { font-size:.8rem; color:#999; margin-bottom:16px; }
+.giving-card h3 { font-family:'Cormorant Garamond',serif; font-size:1.3rem; color:var(--primary); margin:0 0 12px; }
+.giving-card p { font-size:.875rem; color:#666; line-height:1.7; margin-bottom:24px; }
+.giving-card.featured .btn { background:var(--gold); color:var(--primary); }
+.impact-list { display:flex; flex-direction:column; gap:16px; }
+.impact-item { display:flex; gap:16px; align-items:flex-start; background:#fff; border-radius:10px; padding:20px; box-shadow:0 2px 16px rgba(0,57,92,.07); }
+.impact-icon { width:48px; height:48px; border-radius:10px; background:var(--gold); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.4rem; }
+.impact-item h4 { font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:var(--primary); margin:0 0 4px; }
+.impact-item p { font-size:.875rem; color:#666; margin:0; line-height:1.6; }
+@media(max-width:900px){ .giving-options{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="1.png" alt="Nile Union Academy Logo"><div class="nav-logo-text"><span class="nav-logo-name">Nile Union Academy</span><span class="nav-logo-tagline">Head · Heart · Hand</span></div></a>
+    <ul class="nav-links">
+      <li class="nav-item"><a href="index.html">Home</a></li>
+      <li class="nav-item has-dropdown"><a href="about.html">About NUA</a><div class="dropdown"><a href="about.html">About Us</a><a href="glance.html">NUA at a Glance</a><a href="history.html">History of NUA</a><a href="beliefs.html">Our Beliefs</a><a href="staff.html">Admin &amp; Staff</a></div></li>
+      <li class="nav-item has-dropdown"><a href="#">Academics</a><div class="dropdown"><a href="online-learning.html">Online Learning</a><a href="qa.html">Q &amp; A</a></div></li>
+      <li class="nav-item"><a href="news.html">News &amp; Events</a></li>
+      <li class="nav-item"><a href="admissions.html">Admissions</a></li>
+      <li class="nav-item"><a href="contact.html">Contact</a></li>
+      <li class="nav-item has-dropdown active"><a href="#">More</a><div class="dropdown"><a href="contribute.html">Contribute</a><a href="staff-emails.html">Staff Emails</a></div></li>
+    </ul>
+    <div class="nav-ctas"><a href="contact.html" class="btn btn-ghost btn-sm">Contact Us</a><a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a></div>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="about.html">About Us</a>
+  <div class="mobile-nav-sub"><a href="glance.html">NUA at a Glance</a><a href="history.html">History of NUA</a><a href="beliefs.html">Our Beliefs</a><a href="staff.html">Admin &amp; Staff</a></div>
+  <a href="online-learning.html">Online Learning</a><a href="qa.html">Q &amp; A</a><a href="news.html">News &amp; Events</a><a href="admissions.html">Admissions</a><a href="contact.html">Contact</a><a href="contribute.html">Contribute</a><a href="staff-emails.html">Staff Emails</a>
+  <div style="padding:16px 0;border-top:1px solid rgba(255,255,255,.15);margin-top:8px"><a href="admissions.html" class="btn btn-primary" style="width:100%;text-align:center">Apply Now</a></div>
+</div>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1600&q=85&auto=format&fit=crop')">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Contribute</span></div>
+    <h1 class="page-hero-title">Partner with<br><em>NUA's Mission</em></h1>
+    <p class="page-hero-sub">Your generosity transforms lives — from the Nile to the Nations.</p>
+  </div>
+</section>
+
+<!-- WHY GIVE -->
+<section class="section-pad bg-white">
+  <div class="container">
+    <div class="split-grid">
+      <div class="fade-left">
+        <div class="section-tag">Why Give</div>
+        <h2 class="section-title">Every Gift<br><em>Changes a Life</em></h2>
+        <p class="prose">For over seven decades, Nile Union Academy has been a place where young people from across the Middle East, Africa, and the world encounter an education rooted in faith, excellence, and purpose.</p>
+        <p class="prose">This mission endures because of people like you — alumni, friends, churches, and organizations who believe that a Christ-centered education is one of the greatest investments we can make in the next generation.</p>
+        <p class="prose">Your contribution to NUA directly supports scholarships, faculty, campus facilities, and the programs that make NUA extraordinary. Together, we are shaping eternity.</p>
+        <a href="#give-form" class="btn btn-primary mt-32">Give Today →</a>
+      </div>
+      <div class="fade-right">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=85&auto=format&fit=crop" alt="Students studying" style="width:100%;border-radius:16px;box-shadow:0 24px 64px rgba(0,57,92,.15)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section-pad bg-light">
+  <div class="container">
+    <div class="split-grid">
+      <div class="fade-left">
+        <div class="section-tag">Your Impact</div>
+        <h2 class="section-title">What Your Gift<br><em>Makes Possible</em></h2>
+        <div class="impact-list mt-32">
+          <div class="impact-item">
+            <div class="impact-icon">📚</div>
+            <div><h4>Student Scholarships</h4><p>Financial assistance that makes a quality Adventist education accessible to students who could not otherwise afford it.</p></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-icon">🏛️</div>
+            <div><h4>Campus Facilities</h4><p>Modernized classrooms, laboratories, and student dormitories that create an exceptional learning environment.</p></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-icon">✝️</div>
+            <div><h4>Spiritual Programs</h4><p>Chapels, weeks of prayer, mission trips, and pastoral care that nurture faith and character formation.</p></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-icon">🌍</div>
+            <div><h4>Faculty &amp; Excellence</h4><p>Attracting and retaining gifted, mission-driven educators who pour their lives into students.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-right">
+        <!-- Testimonial -->
+        <div style="background:var(--primary);border-radius:16px;padding:40px;color:#fff;margin-bottom:24px">
+          <div style="font-size:2.5rem;color:var(--gold);font-family:'Cormorant Garamond',serif;line-height:1;margin-bottom:16px">"</div>
+          <p style="color:rgba(255,255,255,.9);font-size:1.05rem;line-height:1.8;font-family:'Cormorant Garamond',serif;font-style:italic">NUA gave me more than a diploma. It gave me a foundation — in Christ, in character, in community. I am who I am today because of the people and programs at NUA. That's worth giving back to.</p>
+          <div style="margin-top:20px;display:flex;align-items:center;gap:12px">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&q=85&auto=format&fit=crop&crop=faces" alt="Alumnus" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)">
+            <div><div style="color:var(--gold);font-weight:700;font-size:.9rem">Asaad Ibrahim</div><div style="color:rgba(255,255,255,.6);font-size:.8rem">NUA Alumni — Class of 2008</div></div>
+          </div>
+        </div>
+        <div style="background:var(--gold);border-radius:16px;padding:32px;text-align:center">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--primary);line-height:1">70+</div>
+          <div style="font-size:.9rem;color:var(--primary);font-weight:600;margin-top:4px">Years of changing lives</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GIVING OPTIONS -->
+<section class="section-pad bg-white">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;margin-bottom:56px">
+      <div class="section-tag">Ways to Give</div>
+      <h2 class="section-title">Choose Your Level<br><em>of Partnership</em></h2>
+    </div>
+    <div class="giving-options">
+      <div class="giving-card fade-up d1">
+        <div class="giving-amount">$50</div>
+        <div class="giving-period">/ month</div>
+        <h3>Friend of NUA</h3>
+        <p>Help cover the cost of textbooks and learning materials for a student in need.</p>
+        <a href="#give-form" class="btn btn-primary">Give $50/mo</a>
+      </div>
+      <div class="giving-card featured fade-up d2">
+        <div class="giving-amount" style="color:var(--gold)">$150</div>
+        <div class="giving-period" style="color:rgba(255,255,255,.5)">/ month</div>
+        <h3>NUA Partner</h3>
+        <p>Provide a partial scholarship — covering living expenses and academic fees for a boarding student.</p>
+        <a href="#give-form" class="btn btn-gold">Give $150/mo</a>
+      </div>
+      <div class="giving-card fade-up d3">
+        <div class="giving-amount">$500</div>
+        <div class="giving-period">/ month</div>
+        <h3>NUA Champion</h3>
+        <p>Fully sponsor a student's education — tuition, boarding, and all academic support for an entire year.</p>
+        <a href="#give-form" class="btn btn-primary">Give $500/mo</a>
+      </div>
+    </div>
+    <p style="text-align:center;color:#999;font-size:.875rem;margin-top:24px">Prefer a one-time gift or a custom amount? Use the form below — every gift of any size makes a difference.</p>
+  </div>
+</section>
+
+<!-- DONATION FORM -->
+<section class="section-pad bg-light" id="give-form">
+  <div class="container" style="max-width:720px">
+    <div class="section-header fade-up" style="text-align:center;margin-bottom:48px">
+      <div class="section-tag">Donate</div>
+      <h2 class="section-title">Make Your <em>Gift Today</em></h2>
+    </div>
+    <div class="contact-form-wrap fade-up">
+      <form class="contact-form" id="donateForm">
+        <div class="form-row-2">
+          <div class="form-group"><label>First Name *</label><input type="text" name="first_name" required placeholder="First name"></div>
+          <div class="form-group"><label>Last Name *</label><input type="text" name="last_name" required placeholder="Last name"></div>
+        </div>
+        <div class="form-group"><label>Email Address *</label><input type="email" name="email" required placeholder="your@email.com"></div>
+        <div class="form-row-2">
+          <div class="form-group"><label>Gift Amount (USD) *</label><input type="number" name="amount" required placeholder="e.g. 100" min="1"></div>
+          <div class="form-group"><label>Gift Type *</label><select name="type" required><option value="">Select type</option><option value="one-time">One-time Gift</option><option value="monthly">Monthly Recurring</option><option value="annual">Annual Gift</option></select></div>
+        </div>
+        <div class="form-group"><label>Designate Your Gift (optional)</label>
+          <select name="designation">
+            <option value="">Where it's needed most</option>
+            <option value="scholarship">Student Scholarships</option>
+            <option value="facilities">Campus Facilities</option>
+            <option value="spiritual">Spiritual Programs</option>
+            <option value="faculty">Faculty Support</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message or Special Instructions (optional)</label><textarea name="message" rows="4" placeholder="Any notes about your gift..."></textarea></div>
+        <button type="submit" class="btn btn-primary form-submit">Submit Gift Inquiry →</button>
+        <div class="form-success" id="formSuccess">Thank you for your generosity! Our team will follow up with payment details within 1–2 business days.</div>
+        <p style="font-size:.8rem;color:#999;margin-top:12px;text-align:center">This form sends your gift inquiry to our Development Office, who will contact you with secure payment options. NUA is a registered non-profit educational institution.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER WAYS TO GIVE -->
+<section class="section-pad bg-white">
+  <div class="container" style="max-width:860px;text-align:center">
+    <div class="section-tag fade-up">Other Ways to Give</div>
+    <h2 class="section-title fade-up">Beyond Financial <em>Gifts</em></h2>
+    <div class="cards-grid-2 mt-48">
+      <div class="mission-card fade-up d1" style="text-align:left">
+        <div class="mission-card-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Pray for NUA</h3>
+        <p>Join us in prayer for our students, staff, and the ongoing mission of NUA. Prayer partners are the most essential supporters of all.</p>
+      </div>
+      <div class="mission-card fade-up d2" style="text-align:left">
+        <div class="mission-card-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></div>
+        <h3>Spread the Word</h3>
+        <p>Tell others about NUA. Share our story on social media, in your church, or with families looking for a quality Adventist education.</p>
+      </div>
+      <div class="mission-card fade-up d3" style="text-align:left">
+        <div class="mission-card-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Volunteer Your Skills</h3>
+        <p>Professionals with skills in teaching, construction, healthcare, or technology are welcome to volunteer time and expertise on campus.</p>
+      </div>
+      <div class="mission-card fade-up d4" style="text-align:left">
+        <div class="mission-card-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+        <h3>Donate Supplies</h3>
+        <p>Books, laboratory equipment, sports gear, musical instruments, and other supplies are always appreciated. Contact us for current needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="admissions-cta">
+  <div class="admissions-cta-bg" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=85&auto=format&fit=crop')"></div>
+  <div class="admissions-cta-overlay"></div>
+  <div class="container admissions-cta-content">
+    <div class="section-tag">Questions?</div>
+    <h2 class="admissions-cta-title">Together, we shape<br><em>eternity.</em></h2>
+    <div class="cta-buttons"><a href="contact.html" class="btn btn-gold">Contact Us →</a><a href="about.html" class="btn btn-outline-white">Learn About NUA</a></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a href="index.html" class="f-logo"><img src="1.png" alt="NUA Logo"><div><span class="f-logo-name">Nile Union Academy</span><span class="f-logo-tag">Head · Heart · Hand</span></div></a><p class="f-about">A Christ-centered Seventh-day Adventist boarding and day high school near Cairo, Egypt.</p><div class="f-socials"><a href="#" class="f-social-a" aria-label="Facebook"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></div></div>
+      <div><h4 class="f-col-title">Quick Links</h4><ul class="f-links"><li><a href="about.html">About Us</a></li><li><a href="history.html">History of NUA</a></li><li><a href="beliefs.html">Our Beliefs</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="staff.html">Admin &amp; Staff</a></li><li><a href="news.html">News &amp; Events</a></li></ul></div>
+      <div><h4 class="f-col-title">More</h4><ul class="f-links"><li><a href="glance.html">NUA at a Glance</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="contribute.html">Contribute</a></li><li><a href="staff-emails.html">Staff Emails</a></li></ul><div style="margin-top:32px"><a href="admissions.html" class="btn btn-primary btn-sm">Apply Now →</a></div></div>
+      <div><h4 class="f-col-title">Contact Us</h4><div class="f-contact-row"><div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="f-contact-text">Km 8, Alexandria Desert Road<br>Near Cairo, Egypt</div></div><div class="f-contact-row"><div class="f-contact-icon"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="f-contact-text">info@nuasda.org</div></div></div>
+    </div>
+    <div class="footer-bottom"><p class="f-copy">© 2025 Nile Union Academy. All rights reserved. | A Seventh-day Adventist Institution</p><div class="f-bottom-links"><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="admissions.html">Apply Now</a></div></div>
+  </div>
+</footer>
+
+<div class="video-modal" id="videoModal"><div class="video-modal-inner"><button class="modal-close" id="videoModalClose">✕</button><iframe id="videoModalFrame" src="" allowfullscreen allow="autoplay"></iframe></div></div>
+<script src="script.js"></script>
+</body>
+</html>
